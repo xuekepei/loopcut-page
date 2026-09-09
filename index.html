@@ -6,6 +6,7 @@
 <title>LoopCut 循环视频工具 — 短视频自动循环，填满整首音乐</title>
 <meta name="description" content="LoopCut 是一款极简的 iPad 循环视频工具。导入音乐和一段短视频，视频自动循环填满整首歌的时长，每个接缝自动交叉淡化。做长视频背景，再也不用反复复制粘贴。">
 <meta name="theme-color" content="#F4EFE4">
+<meta name="apple-itunes-app" content="app-id=6786774300">
 
 <link rel="icon" type="image/png" href="assets/favicon.png">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
@@ -156,7 +157,7 @@ h1{
 }
 .tagline .en{display:block;margin-top:4px;font-size:.92em;opacity:.78}
 
-/* 即将上架占位徽章（拿到 App Store 链接后换成官方徽章） */
+/* App Store 下载徽章 */
 .cta{
   display:inline-flex;
   align-items:center;
@@ -164,16 +165,24 @@ h1{
   margin-top:34px;
   padding:13px 26px;
   border-radius:12px;
-  border:1px solid var(--border-strong);
-  background:rgba(92,75,54,.055);
-  color:var(--muted);
+  border:1px solid var(--ink);
+  background:var(--ink);
+  color:#fff;
   text-decoration:none;
-  cursor:default;
+  box-shadow:0 10px 26px -12px rgba(36,30,24,.55);
+  transition:transform .25s ease, box-shadow .25s ease, background .25s ease;
 }
-.cta svg{width:26px;height:26px;flex:none;fill:currentColor;opacity:.6}
+.cta:hover{
+  background:#312a22;
+  transform:translateY(-3px);
+  box-shadow:0 20px 38px -16px rgba(36,30,24,.62), 0 0 30px -12px rgba(239,190,78,.5);
+}
+.cta:active{transform:translateY(-1px)}
+.cta:focus-visible{outline:2px solid var(--amber-deep);outline-offset:3px}
+.cta svg{width:26px;height:26px;flex:none;fill:currentColor;opacity:.95}
 .cta .cta-text{text-align:left;line-height:1.25}
-.cta .cta-top{display:block;font-size:.72rem;letter-spacing:.06em;text-transform:uppercase;opacity:.8}
-.cta .cta-main{display:block;font-size:1.05rem;font-weight:650;color:var(--text)}
+.cta .cta-top{display:block;font-size:.72rem;letter-spacing:.06em;text-transform:uppercase;opacity:.78}
+.cta .cta-main{display:block;font-size:1.05rem;font-weight:650;color:#fff}
 
 .meta{
   list-style:none;
@@ -422,15 +431,15 @@ footer a.mail:hover{color:var(--sage-deep);border-bottom-color:var(--sage-deep)}
         <span class="en">Loop one clip to fill your whole track — smooth cross-dissolve at every seam.</span>
       </p>
 
-      <span class="cta" aria-label="LoopCut 即将上架 App Store">
+      <a class="cta" href="https://apps.apple.com/app/id6786774300" target="_blank" rel="noopener" aria-label="在 App Store 下载 LoopCut">
         <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
           <path d="M17.05 12.54c-.02-2.3 1.88-3.4 1.96-3.46-1.07-1.56-2.73-1.78-3.32-1.8-1.41-.14-2.76.83-3.48.83-.72 0-1.83-.81-3.01-.79-1.55.02-2.98.9-3.77 2.28-1.61 2.79-.41 6.92 1.15 9.18.77 1.11 1.68 2.35 2.87 2.31 1.15-.05 1.59-.74 2.98-.74 1.39 0 1.78.74 3 .72 1.24-.02 2.02-1.13 2.78-2.24.87-1.28 1.23-2.53 1.25-2.59-.03-.01-2.4-.92-2.41-3.65Zm-2.29-6.71c.63-.77 1.06-1.84.94-2.9-.91.04-2.02.61-2.67 1.37-.58.68-1.09 1.77-.96 2.81 1.02.08 2.06-.52 2.69-1.28Z"/>
         </svg>
         <span class="cta-text">
-          <span class="cta-top">Coming Soon</span>
-          <span class="cta-main">即将上架 App Store</span>
+          <span class="cta-top">Download on the</span>
+          <span class="cta-main">App Store</span>
         </span>
-      </span>
+      </a>
 
       <ul class="meta">
         <li>免费使用</li>
@@ -564,15 +573,15 @@ footer a.mail:hover{color:var(--sage-deep);border-bottom-color:var(--sage-deep)}
         <li>氛围视频</li>
         <li>循环 Vlog 背景</li>
       </ul>
-      <span class="cta" aria-label="LoopCut 即将上架 App Store">
+      <a class="cta" href="https://apps.apple.com/app/id6786774300" target="_blank" rel="noopener" aria-label="在 App Store 下载 LoopCut">
         <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
           <path d="M17.05 12.54c-.02-2.3 1.88-3.4 1.96-3.46-1.07-1.56-2.73-1.78-3.32-1.8-1.41-.14-2.76.83-3.48.83-.72 0-1.83-.81-3.01-.79-1.55.02-2.98.9-3.77 2.28-1.61 2.79-.41 6.92 1.15 9.18.77 1.11 1.68 2.35 2.87 2.31 1.15-.05 1.59-.74 2.98-.74 1.39 0 1.78.74 3 .72 1.24-.02 2.02-1.13 2.78-2.24.87-1.28 1.23-2.53 1.25-2.59-.03-.01-2.4-.92-2.41-3.65Zm-2.29-6.71c.63-.77 1.06-1.84.94-2.9-.91.04-2.02.61-2.67 1.37-.58.68-1.09 1.77-.96 2.81 1.02.08 2.06-.52 2.69-1.28Z"/>
         </svg>
         <span class="cta-text">
-          <span class="cta-top">Coming Soon</span>
-          <span class="cta-main">即将上架 App Store</span>
+          <span class="cta-top">Download on the</span>
+          <span class="cta-main">App Store</span>
         </span>
-      </span>
+      </a>
     </div>
   </section>
 
